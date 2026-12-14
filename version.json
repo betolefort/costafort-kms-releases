@@ -1,8 +1,8 @@
 {
-  "versionCode": 64,
-  "versionName": "1.4.3",
-  "mandatory": false,
-  "apkUrl": "https://github.com/betolefort/costafort-rondas-releases/releases/download/kms-v1.4.3/KMs_COSTAFORT_v1.4.3.apk",
-  "sha256": "266b0156b094990488fac0727f954bfa96cd65b5a234d53f2b904998480e118b",
-  "message": "Nova versão do KMs COSTAFORT disponível."
+  "versionCode": 65,
+  "versionName": "1.4.4",
+  "mandatory": true,
+  "apkUrl": "https://github.com/betolefort/costafort-rondas-releases/releases/download/kms-v1.4.4/KMs_COSTAFORT_v1.4.4.apk",
+  "sha256": "2bce5ba5a39e2803225173c580d96464ae466577e3198ef9ccf167ea22c5047c",
+  "message": "Atualização obrigatória do KMs COSTAFORT. Instale a versão 1.4.4."
 }
